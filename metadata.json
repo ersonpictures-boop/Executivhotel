@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Executivo — Lobito, Angola",
+  "description": "Plataforma digital oficial do Hotel Executivo, hotel de 3 estrelas na Restinga, Lobito, Benguela, Angola. Alojamento confortável junto à Baía do Lobito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

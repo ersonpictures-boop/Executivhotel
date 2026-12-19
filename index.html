@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Executivo — Hotel na Restinga, Lobito, Angola</title>
+    <meta
+      name="description"
+      content="Hotel Executivo, hotel de 3 estrelas na Rua Dr. Vieira Machado, Restinga, Lobito. Alojamento para viagens de negócios e lazer junto à Baía do Lobito."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#111E2E" />
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/he-crest-gold.svg" />
+    <link rel="apple-touch-icon" href="/assets/brand/he-crest-gold.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hotel Executivo" />
+    <meta property="og:locale" content="pt_AO" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:title" content="Hotel Executivo — Hotel na Restinga, Lobito, Angola" />
+    <meta
+      property="og:description"
+      content="Hotel Executivo, hotel de 3 estrelas na Restinga, Lobito. Conforto, hospitalidade e proximidade à praia e à Baía do Lobito."
+    />
+    <meta property="og:image" content="/assets/brand/og-image.jpg" />
+    <meta property="og:image:alt" content="Fachada arquitetónica do Hotel Executivo na Restinga, Lobito, Angola" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hotel Executivo — Hotel na Restinga, Lobito, Angola" />
+    <meta
+      name="twitter:description"
+      content="Hotel de 3 estrelas na Restinga, Lobito, Benguela. Consulte alojamentos e envie o seu pedido de reserva."
+    />
+    <meta name="twitter:image" content="/assets/brand/og-image.jpg" />
+
+    <!-- Fonts: Cormorant Garamond (editorial serif) + Plus Jakarta Sans (clean sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Initial factual Schema.org JSON-LD (dynamically refined per route) -->
+    <script id="schema-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Hotel Executivo",
+        "description": "Hotel de 3 estrelas localizado na Restinga, Lobito, província de Benguela, Angola, próximo da praia e da Baía do Lobito.",
+        "starRating": {
+          "@type": "Rating",
+          "ratingValue": "3"
+        },
+        "telephone": "+244931870987",
+        "email": "reservas@hexecutivo.com",
+        "image": "/assets/brand/og-image.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Dr. Vieira Machado, Restinga",
+          "addressLocality": "Lobito",
+          "addressRegion": "Benguela",
+          "addressCountry": "AO"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+244931870987",
+          "email": "reservas@hexecutivo.com",
+          "contactType": "reservations",
+          "availableLanguage": ["Portuguese", "English"]
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white text-charcoal antialiased selection:bg-amber-gold/20 selection:text-navy">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
